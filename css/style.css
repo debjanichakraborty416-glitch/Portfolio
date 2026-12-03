@@ -438,6 +438,44 @@ h2.thanks {
 
 /*--case study page end--*/
 
+/*--motion-graphics and latest project start--*/
+.motion-grahics{
+    padding-top: 90px;
+}
+.motion-grahics h2 {
+    font-size: 32px;
+    line-height: 42px;
+    margin-bottom: 40px;
+}
+
+.latest-projects{
+    padding-top: 90px;
+}
+.latest-projects h2{
+    font-size: 32px;
+    line-height: 42px;
+    margin-bottom: 40px;
+}
+
+.latest-projects .h3{
+    font-size: 22px;
+    line-height: 32px;
+    margin-bottom: 20px;
+}
+.latest-projects p{
+    margin-bottom: 15px;
+}
+.youtube-vedio{
+    max-width: 680px;
+    width: 100%;
+    margin: 20px auto;
+}
+.align-c{align-items: center;}
+.full-image-project {
+    padding: 30px 0 50px 0;
+}
+/*--motion-graphics and latest project ends--*/
+
 
 @media screen and (max-width:814px) {
   .profile{height: 321px;}
