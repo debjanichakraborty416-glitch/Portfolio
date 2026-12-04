@@ -474,6 +474,12 @@ h2.thanks {
 .full-image-project {
     padding: 30px 0 50px 0;
 }
+@media screen and (max-width:767px) {
+    .row {flex-direction: column;}
+    .two-div .col {width: 100%;margin-bottom: 20px;}
+    .youtube-vedio{text-align: center;}
+    .youtube-vedio iframe {height: auto;width: auto;}
+}
 
 /*--motion-graphics and latest project ends--*/
 
