@@ -474,6 +474,13 @@ h2.thanks {
 .full-image-project {
     padding: 30px 0 50px 0;
 }
+.motion-grahics .mb-2{
+    margin-bottom: 20px;
+}
+.mid-motion {
+    max-width: 60%;
+    margin: 0 auto 40px;
+}
 /*--motion-graphics and latest project ends--*/
 
 
