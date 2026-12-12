@@ -39,6 +39,7 @@ body{
   max-width: 100%;
   width: 100%
 }
+.pt-1{padding-top: 30px;}
 
 
 .banner {
@@ -485,6 +486,8 @@ h2.thanks {
 .brand {
     line-height: 0;
 }
+.videoZone, .motion-v{max-width: 720px; width: 100%; margin-left: auto; margin-right: auto;}
+.v-gap{margin: 150px 0;}
 
 @media screen and (max-width:814px) {
   .profile{height: 321px;}
